@@ -1,8 +1,8 @@
 # Lantern League
 
-![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
-![rank](https://make.fun/badge/best-soccer-game-20261207-1600/TonyWanders/soccer-game/rank.svg)
-![reward](https://make.fun/badge/best-soccer-game-20261207-1600/TonyWanders/soccer-game/reward.svg)
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/TonyWanders/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/TonyWanders/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 A complete original seven-a-side soccer game that plays offline in a desktop
 browser. You lead Lantern City, in amber and teal, against Harbor Rovers in
